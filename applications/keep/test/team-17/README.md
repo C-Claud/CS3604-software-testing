@@ -3,7 +3,7 @@
 ## 团队成员
 
 - 组长网站用户名：**CClaud**（来源：仓库根 README；不将其推定为 GitHub 用户名）。
-- 提交前由组长在此补齐实际组员姓名/用户名与分工；当前未提供完整名单，不虚构成员。
+- 组员：王辰骏、吴思衡、江宜阳。
 
 ## 用例索引
 
@@ -12,6 +12,10 @@
 | 编号 | 缺陷摘要 | 方法 | 需求 | 报告与证据 | 独立自动化入口 |
 | --- | --- | --- | --- | --- | --- |
 | white-box-01（缺陷 A） | 搜索高亮改写原文大小写 | 白盒 | REQ-4.1、REQ-2.1 | [报告（含真实页面截图）](cases/white-box-01/README.md) | [regression.test.cjs](cases/white-box-01/regression.test.cjs) |
+| black-box-01 | 从归档页搜索找不到活动笔记 | 黑盒 | REQ-4.1 | [报告与证据](cases/black-box-01/README.md) | 手工复现 |
+| black-box-02 | 清空回收站后撤销误报成功 | 黑盒 | REQ-2.4、REQ-2.5 | [报告与证据](cases/black-box-02/README.md) | 手工复现 |
+| white-box-02 | 回收站内的正文修改会持久化 | 白盒 | REQ-2.5 | [报告与证据](cases/white-box-02/README.md) | 手工复现 |
+| white-box-03 | 切换侧栏标签后旧关键词仍过滤笔记 | 白盒 | REQ-3.2、REQ-4.1 | [报告与证据](cases/white-box-03/README.md) | 手工复现 |
 
 > 后续用例在这里追加一行，不改写已有用例目录或把多个缺陷混进同一份报告。
 
