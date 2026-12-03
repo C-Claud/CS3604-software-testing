@@ -1,0 +1,19 @@
+Team 17 / black-box-03
+Command (repository root):
+  node tools/whitebox-demo/cli.mjs run --app keep --source frontend/app.js --test 74581221dbe0
+Run directory:
+  .whitebox-demo/runs/2026-12-03T12-06-40-868Z-d4ad5dbb
+Environment:
+  Node.js v24.21.0; Chromium via tools/whitebox-demo (Playwright); isolated app instance.
+Result:
+  Case 74581221dbe0: failed; coverage=collected
+  Unified report: .whitebox-demo/runs/2026-12-03T12-06-40-868Z-d4ad5dbb/report/index.html
+
+Failure (expected on the target implementation):
+  REQ-2.6: Archived view does not keep the note color palette open
+  Locator: getByRole('group', { name: 'Background color', exact: true })
+  Expected: 0
+  Received: 1
+  Location: applications/keep/test/team-17/cases/black-box-03/repro.spec.ts:48
+
+The failure is a business assertion mismatch, not an environment/startup error.
