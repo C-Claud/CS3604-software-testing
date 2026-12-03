@@ -1,0 +1,31 @@
+{
+  "title": "Persistent note [b17-04]",
+  "original": "\nFirst line\nSecond line",
+  "environment": {
+    "node": "v24.20.0",
+    "playwright": "1.58.2",
+    "chromium": "145.0.7632.6",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "actual": {
+    "controlReopened": "First line\nSecond line",
+    "entered": "\nFirst line\nSecond line",
+    "savedBeforeReopen": "\nFirst line\nSecond line",
+    "persistedBeforeReopen": "\nFirst line\nSecond line",
+    "reopened": "First line\nSecond line",
+    "persistedAfterClose": "First line\nSecond line",
+    "storedAfterClose": "First line\nSecond line"
+  },
+  "expected": {
+    "controlReopened": "First line\nSecond line",
+    "entered": "\nFirst line\nSecond line",
+    "savedBeforeReopen": "\nFirst line\nSecond line",
+    "persistedBeforeReopen": "\nFirst line\nSecond line",
+    "reopened": "\nFirst line\nSecond line",
+    "persistedAfterClose": "\nFirst line\nSecond line",
+    "storedAfterClose": "\nFirst line\nSecond line"
+  }
+}
