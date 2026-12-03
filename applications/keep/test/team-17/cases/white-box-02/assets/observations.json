@@ -1,0 +1,23 @@
+{
+  "chromium": "156.0.8078.4",
+  "runs": [
+    {
+      "run": 1,
+      "scenario": "edit-in-trash",
+      "observed": {
+        "original": "Original text before deleting.",
+        "changedInTrash": 1,
+        "originalInTrash": 0
+      }
+    },
+    {
+      "run": 2,
+      "scenario": "edit-in-trash",
+      "observed": {
+        "original": "Original text before deleting.",
+        "changedInTrash": 1,
+        "originalInTrash": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chromium": "156.0.8078.4",
+  "runs": [
+    {
+      "run": 1,
+      "scenario": "undo-after-empty-trash",
+      "observed": {
+        "stillOffersUndo": 1,
+        "afterEmpty": 0,
+        "claimsUndoSucceeded": 1,
+        "restoredActive": 0,
+        "activeControl": 1,
+        "restoredTrash": 0
+      }
+    },
+    {
+      "run": 2,
+      "scenario": "undo-after-empty-trash",
+      "observed": {
+        "stillOffersUndo": 1,
+        "afterEmpty": 0,
+        "claimsUndoSucceeded": 1,
+        "restoredActive": 0,
+        "activeControl": 1,
+        "restoredTrash": 0
+      }
+    }
+  ]
+}

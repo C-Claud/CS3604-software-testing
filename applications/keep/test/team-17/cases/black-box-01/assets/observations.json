@@ -1,0 +1,25 @@
+{
+  "chromium": "156.0.8078.4",
+  "runs": [
+    {
+      "run": 1,
+      "scenario": "search-from-archive",
+      "observed": {
+        "query": "orchid",
+        "activeMatches": 0,
+        "unrelatedArchived": 1,
+        "activeMatchesFromNotes": 1
+      }
+    },
+    {
+      "run": 2,
+      "scenario": "search-from-archive",
+      "observed": {
+        "query": "orchid",
+        "activeMatches": 0,
+        "unrelatedArchived": 1,
+        "activeMatchesFromNotes": 1
+      }
+    }
+  ]
+}
