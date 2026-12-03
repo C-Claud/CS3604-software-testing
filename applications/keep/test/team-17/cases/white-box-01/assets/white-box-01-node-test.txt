@@ -1,0 +1,143 @@
+Source commit: cfacdb1322043bbd3b34b90ac74ad65fef9595c7
+Runtime: v24.20.0; win32; x64
+Command: node --test --test-reporter=tap applications/keep/test/team-17/cases/white-box-01/regression.test.cjs
+Exit code: 1
+Evidence scope: source-extracted rendering functions, not a browser end-to-end run.
+Screenshot-related A4 uses an isolated lowercase-title / uppercase-query fixture; screenshots are separate user-provided evidence.
+
+Formatting: trailing spaces on lines removed for Git whitespace checks; test content unchanged.
+
+TAP version 13
+# title display: actual="study schedule [a17-01]"; expected="Study schedule [a17-01]"
+# title fragment: actual="st"; expected="St"
+# content display: actual="REminder content"; expected="Reminder content"
+# content fragment: actual="RE"; expected="Re"
+# note accessible name: actual="Study schedule [a17-01]"; expected="Study schedule [a17-01]"
+# note visible title: actual="study schedule [a17-01]"; expected="Study schedule [a17-01]"
+# screenshot-scenario title display: actual="STudy schedule [a17-03]"; expected="study schedule [a17-03]"
+# screenshot-scenario fragment: actual="ST"; expected="st"
+# Subtest: A1: title search st preserves the original fragment St
+not ok 1 - A1: title search st preserves the original fragment St
+  ---
+  duration_ms: 1.3556
+  type: 'test'
+  location: 'D:\\jyy\\academy\\(2026-2027-1)-CS3604-01\\bug_find\\CS3604-software-testing\\applications\\keep\\test\\team-17\\cases\\white-box-01\\regression.test.cjs:46:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+
+    'st' !== 'St'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'St'
+  actual: 'st'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (D:\jyy\academy\(2026-2027-1)-CS3604-01\bug_find\CS3604-software-testing\applications\keep\test\team-17\cases\white-box-01\regression.test.cjs:51:10)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1397:25)
+    Test.start (node:internal/test_runner/test:1257:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+  ...
+# Subtest: A2: content search RE preserves the original fragment Re
+not ok 2 - A2: content search RE preserves the original fragment Re
+  ---
+  duration_ms: 0.7892
+  type: 'test'
+  location: 'D:\\jyy\\academy\\(2026-2027-1)-CS3604-01\\bug_find\\CS3604-software-testing\\applications\\keep\\test\\team-17\\cases\\white-box-01\\regression.test.cjs:55:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+
+    'RE' !== 'Re'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Re'
+  actual: 'RE'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (D:\jyy\academy\(2026-2027-1)-CS3604-01\bug_find\CS3604-software-testing\applications\keep\test\team-17\cases\white-box-01\regression.test.cjs:60:10)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1397:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+    Test.postRun (node:internal/test_runner/test:1537:19)
+    Test.run (node:internal/test_runner/test:1462:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+  ...
+# Subtest: A3: searched note accessible name equals its visible title
+not ok 3 - A3: searched note accessible name equals its visible title
+  ---
+  duration_ms: 0.4302
+  type: 'test'
+  location: 'D:\\jyy\\academy\\(2026-2027-1)-CS3604-01\\bug_find\\CS3604-software-testing\\applications\\keep\\test\\team-17\\cases\\white-box-01\\regression.test.cjs:64:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+
+    + 'study schedule [a17-01]'
+    - 'Study schedule [a17-01]'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Study schedule [a17-01]'
+  actual: 'study schedule [a17-01]'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (D:\jyy\academy\(2026-2027-1)-CS3604-01\bug_find\CS3604-software-testing\applications\keep\test\team-17\cases\white-box-01\regression.test.cjs:76:10)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1397:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+    Test.postRun (node:internal/test_runner/test:1537:19)
+    Test.run (node:internal/test_runner/test:1462:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+  ...
+# Subtest: A4: screenshot scenario search ST preserves lowercase title fragment st
+not ok 4 - A4: screenshot scenario search ST preserves lowercase title fragment st
+  ---
+  duration_ms: 0.1794
+  type: 'test'
+  location: 'D:\\jyy\\academy\\(2026-2027-1)-CS3604-01\\bug_find\\CS3604-software-testing\\applications\\keep\\test\\team-17\\cases\\white-box-01\\regression.test.cjs:81:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+
+    'ST' !== 'st'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'st'
+  actual: 'ST'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (D:\jyy\academy\(2026-2027-1)-CS3604-01\bug_find\CS3604-software-testing\applications\keep\test\team-17\cases\white-box-01\regression.test.cjs:86:10)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1397:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+    Test.postRun (node:internal/test_runner/test:1537:19)
+    Test.run (node:internal/test_runner/test:1462:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+  ...
+# Subtest: control: empty query preserves the original text
+ok 5 - control: empty query preserves the original text
+  ---
+  duration_ms: 0.1221
+  type: 'test'
+  ...
+# Subtest: control: same-case query preserves the original text
+ok 6 - control: same-case query preserves the original text
+  ---
+  duration_ms: 0.0878
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 2
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 85.6804
