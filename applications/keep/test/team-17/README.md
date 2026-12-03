@@ -16,6 +16,7 @@
 | black-box-02 | 清空回收站后撤销误报成功 | 黑盒 | REQ-2.4、REQ-2.5 | [报告与证据](cases/black-box-02/README.md) | 手工复现 |
 | white-box-02 | 回收站内的正文修改会持久化 | 白盒 | REQ-2.5 | [报告与证据](cases/white-box-02/README.md) | 手工复现 |
 | white-box-03 | 切换侧栏标签后旧关键词仍过滤笔记 | 白盒 | REQ-3.2、REQ-4.1 | [报告与证据](cases/white-box-03/README.md) | 手工复现 |
+| white-box-04（缺陷 B） | 重开并关闭编辑器丢失正文首个换行 | 白盒 | REQ-2.2、REQ-2.3 | [报告与真实截图](cases/white-box-04/README.md) | [regression.test.cjs](cases/white-box-04/regression.test.cjs) |
 
 > 后续用例在这里追加一行，不改写已有用例目录或把多个缺陷混进同一份报告。
 

@@ -1,0 +1,107 @@
+Source baseline commit: a6409d14d7cfcd49f5cca81b4e6557477b67cc7a
+Runtime: v24.20.0; win32; x64
+Playwright: 1.58.2
+Command: node --test --test-reporter=tap applications/keep/test/team-17/cases/white-box-04/regression.test.cjs
+Evidence output: KEEP_EVIDENCE_DIR points to this assets directory.
+Scope: isolated original Keep server + Chromium UI; no baseline tests executed.
+Exit code: 1
+Formatting: trailing spaces removed only.
+
+TAP version 13
+# environment: {"node":"v24.20.0","playwright":"1.58.2","chromium":"145.0.7632.6","viewport":{"width":1280,"height":720}}
+# actual: {"controlReopened":"First line\\nSecond line","entered":"\\nFirst line\\nSecond line","savedBeforeReopen":"\\nFirst line\\nSecond line","persistedBeforeReopen":"\\nFirst line\\nSecond line","reopened":"First line\\nSecond line","persistedAfterClose":"First line\\nSecond line","storedAfterClose":"First line\\nSecond line"}
+# expected: {"controlReopened":"First line\\nSecond line","entered":"\\nFirst line\\nSecond line","savedBeforeReopen":"\\nFirst line\\nSecond line","persistedBeforeReopen":"\\nFirst line\\nSecond line","reopened":"\\nFirst line\\nSecond line","persistedAfterClose":"\\nFirst line\\nSecond line","storedAfterClose":"\\nFirst line\\nSecond line"}
+# Subtest: B: open and close without editing preserves the leading blank line
+not ok 1 - B: open and close without editing preserves the leading blank line
+  ---
+  duration_ms: 867.9699
+  type: 'test'
+  location: 'D:\\jyy\\academy\\(2026-2027-1)-CS3604-01\\bug_find\\CS3604-software-testing\\applications\\keep\\test\\team-17\\cases\\white-box-04\\regression.test.cjs:23:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+
+      {
+        controlReopened: 'First line\nSecond line',
+        entered: '\nFirst line\nSecond line',
+    +   persistedAfterClose: 'First line\nSecond line',
+    -   persistedAfterClose: '\nFirst line\nSecond line',
+        persistedBeforeReopen: '\nFirst line\nSecond line',
+    +   reopened: 'First line\nSecond line',
+    -   reopened: '\nFirst line\nSecond line',
+        savedBeforeReopen: '\nFirst line\nSecond line',
+    +   storedAfterClose: 'First line\nSecond line'
+    -   storedAfterClose: '\nFirst line\nSecond line'
+      }
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    controlReopened: |-
+      First line
+      Second line
+    entered: |-
+
+      First line
+      Second line
+    savedBeforeReopen: |-
+
+      First line
+      Second line
+    persistedBeforeReopen: |-
+
+      First line
+      Second line
+    reopened: |-
+
+      First line
+      Second line
+    persistedAfterClose: |-
+
+      First line
+      Second line
+    storedAfterClose: |-
+
+      First line
+      Second line
+  actual:
+    controlReopened: |-
+      First line
+      Second line
+    entered: |-
+
+      First line
+      Second line
+    savedBeforeReopen: |-
+
+      First line
+      Second line
+    persistedBeforeReopen: |-
+
+      First line
+      Second line
+    reopened: |-
+      First line
+      Second line
+    persistedAfterClose: |-
+      First line
+      Second line
+    storedAfterClose: |-
+      First line
+      Second line
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (D:\jyy\academy\(2026-2027-1)-CS3604-01\bug_find\CS3604-software-testing\applications\keep\test\team-17\cases\white-box-04\regression.test.cjs:111:10)
+    async Test.run (node:internal/test_runner/test:1404:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1311.7639
